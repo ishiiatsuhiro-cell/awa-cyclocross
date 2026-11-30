@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { client } from '../lib/microcms';
+import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 
 type News = {
   id: string;
@@ -37,6 +38,7 @@ const race = await client.getObject<Race>({
 
 <html lang="ja">
 <head>
+  <GoogleAnalytics />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width" />
   <title>AWA CYCLOCROSS</title>

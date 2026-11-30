@@ -1,6 +1,7 @@
 ---
 import { client } from '../../lib/microcms';
 import '../../styles/global.css';
+import GoogleAnalytics from "../../components/GoogleAnalytics.astro";
 
 type News = {
   id: string;
@@ -30,6 +31,7 @@ const formatDate = (date: string) =>
 
 <html lang="ja">
   <head>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NEWS | AWA CYCLOCROSS</title>
@@ -156,6 +158,7 @@ const formatDate = (date: string) =>
             </svg>
             <span>CONTACT</span>
           </a>
+           <a href="/privacy">PRIVACY POLICY</a>
         </div>
         </div>
     </footer>
