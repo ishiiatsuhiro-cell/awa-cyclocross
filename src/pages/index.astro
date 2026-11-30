@@ -56,12 +56,13 @@ const race = await client.getObject<Race>({
         <span>AWA CYCLOCROSS</span>
       </a>
 
-      <div class="navlinks">
-        <a href="/race">RACE</a>
-        <a href="/about">ABOUT CX</a>
-        <a href="/news">NEWS</a>
-        <a href="/race#entry">ENTRY</a>
-      </div>
+<div class="navlinks">
+  <a href="/race">RACE</a>
+  <a href="/about">ABOUT CX</a>
+  <a href="/oscx">岡山・四国クロス</a>
+  <a href="/news">NEWS</a>
+  <a href="/race#entry">ENTRY</a>
+</div>
     </nav>
   </header>
 
@@ -128,7 +129,20 @@ const race = await client.getObject<Race>({
 </div>
 </section>
 
+<section class="oscx-info">
+  <div class="oscx-inner">
+    <h2>岡山・四国クロス</h2>
 
+    <p>
+      岡山・四国地域のシクロクロス大会が連携し、
+      競技の普及と発展を目指します。
+    </p>
+
+    <a class="oscx-button" href="/oscx">
+      岡山・四国クロスについて →
+    </a>
+  </div>
+</section>
 
 <section class="section" id="about">
   <div class="section-head">
@@ -141,10 +155,9 @@ const race = await client.getObject<Race>({
 
   <div class="nearby-races">
     <a href="https://kansaicross.com" class="race-link" data-astro-cid-lcdefpme>関西シクロクロス ↗</a>
-    <a href="https://sites.google.com/view/okayamashikokucx/home?authuser=0" class="race-link">岡山・四国シクロクロス ↗</a>
     <a href="https://kochicyclocross.wordpress.com" class="race-link">高知シクロクロス ↗</a>
     <a href="https://www.facebook.com/sanukicyclocrosszentsuji" class="race-link">さぬきシクロクロス ↗</a>
-    <a href="https://www.facebook.com/cyclocrosshiroshima" class="race-link">岡山シクロクロス ↗</a>
+    <a href="https://www.facebook.com/cyclocrosshiroshima" class="race-link">オカヤマシクロクロス ↗</a>
     <a href="https://www.cyclocross.jp" class="race-link">AJOCC ↗</a> 
 
   </div>
@@ -453,5 +466,54 @@ const race = await client.getObject<Race>({
     object-fit: cover;
     object-position: center;
   }
+.oscx-info {
+  background: #e5eae1;
+  border-top: 1px solid #d8d9d2;
+  border-bottom: 1px solid #d8d9d2;
+}
 
+.oscx-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 36px 28px;
+  color: #173f46;
+}
+
+.oscx-inner h2 {
+  font-size: 24px;
+  margin: 0 0 16px;
+}
+
+.oscx-inner p {
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.oscx-button {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 1px solid #193f49;
+  border-radius: 4px;
+  color: #193f49;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.oscx-button:hover {
+  background: #193f49;
+  color: #ffffff;
+}
+
+@media (max-width: 720px) {
+  .oscx-inner {
+    padding: 28px 18px;
+  }
+
+  .oscx-button {
+    display: block;
+    text-align: center;
+  }
+}
 </style>

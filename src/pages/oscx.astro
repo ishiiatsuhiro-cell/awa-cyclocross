@@ -1,0 +1,216 @@
+---
+import "../styles/global.css";
+import GoogleAnalytics from "../components/GoogleAnalytics.astro";
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <GoogleAnalytics />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>岡山・四国クロス | AWA CYCLOCROSS</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <a class="brand" href="/">
+          <span class="mark">AWA</span>
+          <span>AWA CYCLOCROSS</span>
+        </a>
+
+        <div class="navlinks">
+          <a href="/race">RACE</a>
+          <a href="/about">ABOUT CX</a>
+          <a href="/news">NEWS</a>
+          <a href="/race#entry">ENTRY</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="oscx">
+      <h1>岡山・四国クロス</h1>
+
+      <section>
+        <h2>活動の趣旨</h2>
+
+        <p>
+          岡山・四国クロスは、岡山県と四国地域の
+          シクロクロス大会主催者が連携し、
+          地域におけるシクロクロス競技の普及と発展を
+          目指す取り組みです。
+        </p>
+
+        <p>
+          各大会の特色を生かしながら、
+          主催者間の情報共有や広報活動を通じて、
+          大会の継続的な開催、新規参加者の獲得、
+          競技人口の拡大、地域を越えた交流の促進に
+          取り組みます。
+        </p>
+      </section>
+
+      <section>
+        <h2>連携大会</h2>
+
+        <p>
+          現在は、以下の4大会が連携して
+          活動を進めています。
+        </p>
+
+        <ul class="oscx-members">
+          <li>オカヤマシクロクロス</li>
+          <li>さぬきシクロクロス</li>
+          <li>阿波シクロクロス</li>
+          <li>高知シクロクロス</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>今後の取り組み</h2>
+
+        <p>
+          現段階ではシリーズランキングや総合表彰は
+          実施せず、各大会の連携強化と
+          競技人口の拡大を優先します。
+          今後は、活動の趣旨に賛同する主催者や
+          関係者との連携も広げていく予定です。
+        </p>
+
+        <p>
+          阿波シクロクロスもこの取り組みを通じて、
+          地域に根差したシクロクロス文化の発展を
+          目指してまいります。
+        </p>
+      </section>
+
+      <section>
+        <h2>公式サイト</h2>
+
+        <p>
+          活動の詳細については、
+          岡山・四国クロス公式サイトをご覧ください。
+        </p>
+
+        <a
+          class="oscx-link"
+          href="https://sites.google.com/view/okayamashikokucx/home"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          岡山・四国クロス公式サイト ↗
+        </a>
+      </section>
+
+      <a href="/">← TOPに戻る</a>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          <h2>AWA CYCLOCROSS</h2>
+          <p>© 2026 AWA CYCLOCROSS</p>
+        </div>
+
+        <div class="footer-links">
+          <a
+            href="https://www.facebook.com/awacyclocross?locale=ja_JP"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            FACEBOOK
+          </a>
+
+          <a href="mailto:awacyclocross@gmail.com">
+            CONTACT
+          </a>
+
+          <a href="/privacy">PRIVACY POLICY</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .oscx {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+    line-height: 1.9;
+    color: #173f46;
+  }
+
+  .oscx h1 {
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.4;
+    margin: 0 0 40px;
+  }
+
+  .oscx section {
+    margin-bottom: 40px;
+  }
+
+  .oscx h2 {
+    font-size: 22px;
+    border-bottom: 1px solid #d8d9d2;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+
+  .oscx p {
+    margin-bottom: 16px;
+  }
+
+  .oscx-members {
+    padding-left: 24px;
+    margin: 20px 0;
+  }
+
+  .oscx-members li {
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .oscx a {
+    color: #2f6f78;
+  }
+
+  .oscx-link {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid #193f49;
+    border-radius: 4px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .oscx-link:hover {
+    background: #193f49;
+    color: #ffffff;
+  }
+
+  .footer .footer-links a {
+    color: #ffffff;
+  }
+
+  @media (max-width: 720px) {
+    .oscx {
+      padding: 36px 18px 60px;
+    }
+
+    .oscx h1 {
+      margin-bottom: 30px;
+    }
+
+    .oscx h2 {
+      font-size: 20px;
+    }
+
+    .oscx-link {
+      display: block;
+      text-align: center;
+    }
+  }
+</style>
