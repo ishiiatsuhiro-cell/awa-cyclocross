@@ -2,6 +2,7 @@
 import { client } from '../../lib/microcms';
 import '../../styles/global.css';
 import GoogleAnalytics from "../../components/GoogleAnalytics.astro";
+import Header from "../../components/Header.astro";
 
 type News = {
   id: string;
@@ -94,21 +95,7 @@ const formatDate = (date: string) =>
   </head>
 
   <body>
-<header class="header">
-  <nav class="nav">
-    <a class="brand" href="/">
-      <span class="mark">AWA</span>
-      <span>AWA CYCLOCROSS</span>
-    </a>
-
-    <div class="navlinks">
-      <a href="/race">RACE</a>
-      <a href="/about">ABOUT CX</a>
-      <a href="/news">NEWS</a>
-      <a href="/race#entry">ENTRY</a>
-    </div>
-  </nav>
-</header>
+    <Header />
 
     <main>
       <a href="/" class="back">← TOPに戻る</a>

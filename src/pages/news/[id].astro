@@ -2,6 +2,7 @@
 import { client } from '../../lib/microcms';
 import '../../styles/global.css';
 import GoogleAnalytics from "../../components/GoogleAnalytics.astro";
+import Header from "../../components/Header.astro";
 
 type News = {
   id: string;
@@ -47,21 +48,8 @@ const { article } = Astro.props;
 </head>
   <body>
  
-<header class="header">
-  <nav class="nav">
-    <a class="brand" href="/">
-      <span class="mark">AWA</span>
-      <span>AWA CYCLOCROSS</span>
-    </a>
+<Header />
 
-    <div class="navlinks">
-      <a href="/race">RACE</a>
-      <a href="/about">ABOUT CX</a>
-      <a href="/news">NEWS</a>
-      <a href="/race#entry">ENTRY</a>
-    </div>
-  </nav>
-</header>
 
     <main>
       <p><a href="/news">← NEWS一覧に戻る</a></p>

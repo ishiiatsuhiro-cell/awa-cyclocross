@@ -2,6 +2,7 @@
 ---
 import "../styles/global.css";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
+import Header from "../components/Header.astro";
 ---
 
 <html lang="ja">
@@ -12,21 +13,7 @@ import GoogleAnalytics from "../components/GoogleAnalytics.astro";
     <title>ABOUT CYCLOCROSS | AWA CYCLOCROSS</title>
   </head>
   <body>
-      <header class="header">
-    <nav class="nav">
-      <a class="brand" href="/">
-        <span class="mark">AWA</span>
-        <span>AWA CYCLOCROSS</span>
-      </a>
-
-      <div class="navlinks">
-        <a href="/race">RACE</a>
-        <a href="/about">ABOUT CX</a>
-        <a href="/news">NEWS</a>
-        <a href="/race#entry">ENTRY</a>
-      </div>
-    </nav>
-  </header>
+<Header />
     <main class="about-page">
      <h1>ABOUT CYCLOCROSS</h1>
       <p class="subtitle">シクロクロスとは？</p>

@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
+import Header from "../components/Header.astro";
 ---
 
 <!doctype html>
@@ -13,22 +14,8 @@ import GoogleAnalytics from "../components/GoogleAnalytics.astro";
   </head>
 
   <body>
-    <header class="header">
-      <nav class="nav">
-        <a class="brand" href="/">
-          <span class="mark">AWA</span>
-          <span>AWA CYCLOCROSS</span>
-        </a>
-        <div class="navlinks">
-          <a href="/race">RACE</a>
-          <a href="/about">ABOUT CX</a>
-          <a href="/news">NEWS</a>
-          <a href="/race#entry">ENTRY</a>
-        </div>
-      </nav>
-    </header>
-
-    <main class="privacy">
+<Header />
+<main class="privacy">
       <h1>PRIVACY POLICY</h1>
       <p class="subtitle">プライバシーポリシー</p>
 
