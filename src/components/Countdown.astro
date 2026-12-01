@@ -1,0 +1,63 @@
+<div id="race-countdown" class="countdown" hidden>
+  <span id="countdown-number"></span>
+  <span id="countdown-label"></span>
+</div>
+
+<script>
+  function updateCountdown() {
+    const raceDay = new Date("2027-03-14T00:00:00+09:00");
+    const raceEnd = new Date("2027-03-15T00:00:00+09:00");
+    const now = new Date();
+
+    const container = document.getElementById("race-countdown");
+    const number = document.getElementById("countdown-number");
+    const label = document.getElementById("countdown-label");
+
+    if (!container || !number || !label) return;
+
+    if (now >= raceEnd) {
+      container.hidden = true;
+      return;
+    }
+
+    container.hidden = false;
+
+    if (now >= raceDay) {
+      number.textContent = "RACE DAY";
+      label.textContent = "";
+    } else {
+      const days = Math.ceil(
+        (raceDay.getTime() - now.getTime()) / 86400000
+      );
+
+      number.textContent = String(days);
+      label.textContent = "DAYS TO GO";
+    }
+  }
+
+  updateCountdown();
+  setInterval(updateCountdown, 60000);
+</script>
+
+<style>
+  .countdown {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+  }
+
+  #countdown-number {
+    font-size: 36px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+  }
+
+  #countdown-label {
+    margin-left: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+</style>

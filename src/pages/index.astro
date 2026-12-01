@@ -3,6 +3,7 @@ import '../styles/global.css';
 import { client } from '../lib/microcms';
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 import Header from "../components/Header.astro";
+import Countdown from "../components/Countdown.astro";
 
 type News = {
   id: string;
@@ -78,6 +79,7 @@ const race = await client.getObject<Race>({
       <strong class="next-title">{race.title}</strong>
 
       <p class="next-venue">{race.venue}</p>
+    <Countdown />
     </div>
 
     <a class="cta" href="/race">
