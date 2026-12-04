@@ -1,3 +1,4 @@
+@import "@fontsource-variable/familjen-grotesk/wght.css";
 /* サイト共通：基本設定・ヘッダー */
 
   * {
@@ -12,13 +13,14 @@
     margin: 0;
     background: #f5f3ec;
     color: #182124;
-    font-family:
-      Inter,
-      -apple-system,
-      BlinkMacSystemFont,
-      "Hiragino Sans",
-      "Yu Gothic",
-      sans-serif;
+font-family:
+  "Familjen Grotesk Variable",
+  Inter,
+  -apple-system,
+  BlinkMacSystemFont,
+  "Hiragino Sans",
+  "Yu Gothic",
+  sans-serif;
     line-height: 1.65;
   }
 
@@ -62,13 +64,13 @@
     font-size: 11px;
   }
 
-  .navlinks {
-    display: flex;
-    gap: 28px;
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-  }
+.navlinks {
+  display: flex;
+  gap: 28px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
 
   .navlinks a:hover {
     color: #2f6f78;
